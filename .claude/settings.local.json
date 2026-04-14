@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(npm install:*)",
+      "Bash(npx vite:*)",
+      "Bash(curl -s http://localhost:5173/)",
+      "Bash(curl -s http://localhost:5173/docs/overview)",
+      "Bash(curl -s http://localhost:5173/docs/llm)",
+      "Bash(curl -s http://localhost:5173/docs/api)",
+      "Bash(curl -s http://localhost:5173/docs/kernel)",
+      "Bash(curl -s http://localhost:5173/docs/memory)",
+      "Bash(curl -s http://localhost:5173/docs/status)",
+      "Bash(curl -s http://localhost:5173/docs/chivm)",
+      "Bash(curl -s http://localhost:5173/docs/audio)",
+      "Bash(curl -s http://localhost:5173/docs/spm)",
+      "Bash(curl -s http://localhost:5173/docs/bufferfix)",
+      "Bash(curl -s http://localhost:5173/docs/__TRACKED_VAR__)",
+      "Bash(curl -s http://localhost:5173/docs/filesystem)",
+      "Bash(file src/routes/docs/filesystem/+page.md)",
+      "Bash(python3 -c ':*)",
+      "Bash(node -e \"let d='';process.stdin.setEncoding\\('utf8'\\);process.stdin.on\\('data',c=>d+=c\\);process.stdin.on\\('end',\\(\\)=>{const m=d.match\\(/<title>[^<]*<\\\\/title>/\\);console.log\\(m?m[0]:'not found'\\)}\\)\")",
+      "Bash(node -e \"let d='';process.stdin.setEncoding\\('utf8'\\);process.stdin.on\\('data',c=>d+=c\\);process.stdin.on\\('end',\\(\\)=>{console.log\\(d.includes\\('<h1>500</h1>'\\)?'500 ERROR':'OK - page rendered'\\)}\\)\")"
+    ]
+  }
+}
